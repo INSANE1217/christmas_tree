@@ -154,8 +154,6 @@ Contributions are welcome! Feel free to:
 ## 👤 Author
 
 **Seochan**
-
-- Instagram: [@l_wb_06_](https://www.instagram.com/l_wb_06_/)
 - GitHub: [@INSANE1217](https://github.com/INSANE1217)
 
 ## 📄 License
